@@ -1,0 +1,21 @@
+Modelos exploratórios de associação municipal.
+Distribuição binomial negativa NB2 com ligação log.
+Offset: log da população municipal anual.
+Intercepto aleatório por município nos quatro modelos.
+M0: renda, sem ajuste por região e ano.
+M1: renda e interação região por ano.
+M0 também é condicional ao intercepto aleatório municipal:
+suas razões não são necessariamente iguais às razões agregadas.
+Renda tratada como fator; Q1 é a referência.
+Associação da renda comum às regiões e aos anos nesta especificação.
+IC95% de Wald; somente extraídos quando convergência e Hessiana permitem.
+Convergência não comprova adequação do modelo.
+Os p-valores diagnósticos não devem ser interpretados isoladamente.
+Não foi modelada a dependência espacial entre municípios.
+Intercepto aleatório não garante ausência de dependência temporal residual.
+Cobertura incompleta e subnotificação não são corrigidas pelo ajuste.
+Não se pode inferir efeito causal ou risco individual.
+Q1 de renda não existe no Sul: não estimar contraste específico
+dessa região sem discutir a falta de suporte.
+Não comparar AIC entre numeradores diferentes.
+Nenhum componente de inflação de zeros foi acrescentado automaticamente.

@@ -1,0 +1,29 @@
+REQUERIMENTOS DE BIBLIOTECAS R
+============================
+
+Biblioteca | Para que usamos
+-----------|----------------
+dplyr      | Filtrar, agrupar e calcular taxas por município, grupo e ano.
+tidyr      | Mudar o formato das tabelas, de longo para largo.
+tibble     | Mostrar tabelas no console e criar tabelas pequenas.
+stats      | SII, RII e mudança anual. (Já vem no R; não precisa instalar.)
+MASS       | Binomial negativa, usada só para comparação.
+glmmTMB    | Modelos binomiais negativos mistos (razões de taxas ajustadas).
+geobr      | Baixar as malhas dos municípios e estados do IBGE.
+sf         | Manipular os mapas e juntar com os dados.
+spdep      | Vizinhança, Bayes empírico local, Moran e LISA.
+ggspatial  | Seta do norte e barra de escala.
+ggplot2    | Todos os mapas e gráficos.
+patchwork  | Juntar os painéis A, B, C... em uma figura.
+scales     | Formatar números nos eixos e legendas.
+gt         | Tabelas formatadas em Word e HTML.
+
+INSTALAÇÃO NO R
+--------------
+# Execute uma única vez para instalar os pacotes que não vêm com o R:
+install.packages(c(
+  "dplyr", "tidyr", "tibble", "MASS", "glmmTMB", "geobr",
+  "sf", "spdep", "ggspatial", "ggplot2", "patchwork", "scales", "gt"
+))
+
+# O pacote stats faz parte da instalação padrão do R.

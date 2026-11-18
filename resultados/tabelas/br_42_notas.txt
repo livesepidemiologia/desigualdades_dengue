@@ -1,0 +1,15 @@
+ETAPA 42 — CORRESPONDENCIAS CANDIDATAS
+Processamento: 2026-10-29
+Recorte: registros envolvendo ES, notificados em 2022–2024.
+Lidos os quatro DBF nacionais e os três CSV estaduais.
+Chave: número, data, CNES e município de notificação.
+Número de notificação: zeros iniciais preservados.
+CNES numérico: padronizado em sete dígitos.
+Município: seis primeiros dígitos, sem validar a existência.
+Chaves incompletas não são cruzadas.
+Chaves repetidas são sinalizadas como ambíguas.
+CSV estaduais brutos utilizados: cópias não removidas.
+Correspondência candidata não confirma identidade individual.
+Ausência de correspondência não comprova caso adicional.
+Nenhuma exclusão, soma ou substituição de casos.
+Somente relatórios agregados foram salvos.

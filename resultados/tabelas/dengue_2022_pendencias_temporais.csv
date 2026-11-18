@@ -1,0 +1,43 @@
+﻿"codigo_datasus";"agravo";"classificacao_final";"data_sintomas_original";"registros";"data_sintomas";"ano_epidemiologico";"situacao_data";"ano_arquivo";"situacao_temporal";"situacao_agravo";"classificacao_descricao";"agravo_elegivel";"registro_nao_descartado";"classificacao_10_12";"temporal_elegivel";"residencia_formato_valido"
+"150506";NA;"10";"2021-11-24";"1";"2021-11-24";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320080";NA;"10";"2021-12-22";"1";"2021-12-22";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320090";NA;"10";"2021-12-31";"1";"2021-12-31";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320220";NA;"10";"2021-12-31";"1";"2021-12-31";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320290";NA;"10";"2021-12-29";"3";"2021-12-29";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320290";NA;"10";"2022-01-01";"3";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320305";NA;"10";"2021-12-28";"1";"2021-12-28";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320313";NA;"0";"2021-12-29";"1";"2021-12-29";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Código 0: significado não estabelecido";TRUE;TRUE;FALSE;FALSE;TRUE
+"320320";NA;"10";"2021-12-23";"1";"2021-12-23";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2021-12-26";"2";"2021-12-26";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2021-12-27";"2";"2021-12-27";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2021-12-29";"1";"2021-12-29";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2021-12-30";"4";"2021-12-30";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2021-12-31";"2";"2021-12-31";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320320";NA;"10";"2022-01-01";"2";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320490";NA;"11";"2021-12-30";"1";"2021-12-30";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue com sinais de alarme";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-11-25";"1";"2021-11-25";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-12-09";"1";"2021-12-09";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-12-20";"2";"2021-12-20";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-12-22";"1";"2021-12-22";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-12-23";"1";"2021-12-23";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2021-12-30";"1";"2021-12-30";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"10";"2022-01-01";"2";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"11";"2021-12-24";"1";"2021-12-24";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue com sinais de alarme";TRUE;TRUE;TRUE;FALSE;TRUE
+"320500";NA;"11";"2022-01-01";"1";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue com sinais de alarme";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-11";"2";"2021-12-11";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-23";"1";"2021-12-23";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-27";"1";"2021-12-27";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-28";"1";"2021-12-28";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-30";"1";"2021-12-30";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2021-12-31";"1";"2021-12-31";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320520";NA;"10";"2022-01-01";"2";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320530";NA;"10";"2021-12-28";"1";"2021-12-28";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320530";NA;"10";"2021-12-31";"5";"2021-12-31";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320530";NA;"10";"2022-01-01";"3";"2022-01-01";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+"320530";NA;"11";"2021-12-25";"1";"2021-12-25";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue com sinais de alarme";TRUE;TRUE;TRUE;FALSE;TRUE
+"350330";"A90";"8";NA;"1";NA;NA;"Data ausente";"2022";"Data ausente";"Dengue A90";"Código 8: mantido separado para conferência";TRUE;TRUE;FALSE;FALSE;TRUE
+"350460";"A90";"8";NA;"1";NA;NA;"Data ausente";"2022";"Data ausente";"Dengue A90";"Código 8: mantido separado para conferência";TRUE;TRUE;FALSE;FALSE;TRUE
+"410830";"A90";"8";NA;"2";NA;NA;"Data ausente";"2022";"Data ausente";"Dengue A90";"Código 8: mantido separado para conferência";TRUE;TRUE;FALSE;FALSE;TRUE
+"521530";"A90";"8";NA;"1";NA;NA;"Data ausente";"2022";"Data ausente";"Dengue A90";"Código 8: mantido separado para conferência";TRUE;TRUE;FALSE;FALSE;TRUE
+"530010";NA;"10";"2021-12-28";"1";"2021-12-28";"2021";"Data válida";"2022";"Ano epidemiológico diferente do arquivo";"Agravo ausente";"Dengue";TRUE;TRUE;TRUE;FALSE;TRUE
+NA;"A90";"8";NA;"46";NA;NA;"Data ausente";"2022";"Data ausente";"Dengue A90";"Código 8: mantido separado para conferência";TRUE;TRUE;FALSE;FALSE;FALSE

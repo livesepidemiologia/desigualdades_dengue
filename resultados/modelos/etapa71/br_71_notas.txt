@@ -1,0 +1,15 @@
+Análise descritiva do suporte das comparações; nenhum modelo ajustado.
+População utilizada: mesma série anual da base dos modelos.
+Porte definido a cada ano; municípios podem mudar de categoria.
+Renda e região foram conferidas como constantes por município.
+Células vazias têm zero municípios e taxa não estimável.
+Zeros nas células vazias são totais agregados de conjuntos vazios.
+Nenhuma contagem municipal foi imputada nesta etapa.
+Sobreposição usa a interseção dos mínimos e máximos de Q1 e Q5.
+Uma interseção ampla pode depender de municípios extremos.
+Consultar também p10, p25, mediana, p75 e p90.
+Sobreposição de porte não garante comparabilidade dos grupos.
+Maiores contribuições não equivalem a influência sobre coeficientes.
+Não foram identificados ou excluídos outliers automaticamente.
+Municipio contém o identificador utilizado na base dos modelos.
+Permanecem as ressalvas de cobertura e compatibilização territorial.

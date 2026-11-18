@@ -1,0 +1,13 @@
+ETAPA 43 — CLASSIFICACAO ENTRE FONTES
+Processamento: 2026-10-29
+Notificações de 2022–2024 envolvendo o ES.
+Chave: número, data, CNES e município de notificação.
+Zeros iniciais do número de notificação preservados.
+Pares únicos exigem uma linha em cada fonte.
+Comparação de classificação dos pares com residência concordante.
+Chaves repetidas não foram resolvidas automaticamente.
+Os CSV estaduais brutos incluem as cópias já identificadas.
+Não encontrar correspondência não comprova caso adicional.
+Diferença de classificação não identifica qual fonte está correta.
+Nenhum registro foi integrado, excluído ou substituído.
+Somente relatórios agregados foram salvos.

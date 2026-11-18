@@ -1,0 +1,11 @@
+Recorte exploratório de sensibilidade, específico para Q1 versus Q5.
+Seleção definida por população, renda e região em 2022.
+Nenhum registro de dengue foi usado no critério de seleção.
+Os mesmos municípios são mantidos nos quatro anos.
+O recorte não exige permanência na faixa populacional após 2022.
+Q2–Q4 permanecem na base original, mas não integram este recorte.
+Ausência de Q1 no Sul impede comparação direta regional Q1–Q5.
+Interseção de mínimos e máximos não garante equilíbrio distributivo.
+Grupos com poucos municípios continuam exigindo cautela.
+O recorte muda a população-alvo e não representa automaticamente o Brasil.
+Não foram ajustados modelos nem alteradas contagens originais.

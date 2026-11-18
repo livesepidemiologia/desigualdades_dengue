@@ -1,0 +1,61 @@
+"estratificador";"local";"definicao";"anos_estimaveis";"anos_mesma_direcao_brasil";"anos_direcao_oposta_brasil";"anos_q5_maior_q1";"anos_q5_menor_q1";"menor_numero_municipios_extremos"
+"Densidade demográfica";"Centro-Oeste";"Atual";4;2;2;3;1;23
+"Densidade demográfica";"Centro-Oeste";"Restrita_10_12";4;2;2;3;1;23
+"Densidade demográfica";"Nordeste";"Atual";4;2;2;3;1;238
+"Densidade demográfica";"Nordeste";"Restrita_10_12";4;2;2;3;1;238
+"Densidade demográfica";"Norte";"Atual";4;1;3;0;4;17
+"Densidade demográfica";"Norte";"Restrita_10_12";4;1;3;0;4;17
+"Densidade demográfica";"Sudeste";"Atual";4;2;2;1;3;161
+"Densidade demográfica";"Sudeste";"Restrita_10_12";4;3;1;2;2;161
+"Densidade demográfica";"Sul";"Atual";4;3;1;4;0;105
+"Densidade demográfica";"Sul";"Restrita_10_12";4;3;1;4;0;105
+"Escolaridade";"Centro-Oeste";"Atual";4;3;1;3;1;13
+"Escolaridade";"Centro-Oeste";"Restrita_10_12";4;4;0;4;0;13
+"Escolaridade";"Nordeste";"Atual";4;3;1;3;1;101
+"Escolaridade";"Nordeste";"Restrita_10_12";4;4;0;4;0;101
+"Escolaridade";"Norte";"Atual";4;1;3;1;3;61
+"Escolaridade";"Norte";"Restrita_10_12";4;2;2;2;2;61
+"Escolaridade";"Sudeste";"Atual";4;3;1;3;1;144
+"Escolaridade";"Sudeste";"Restrita_10_12";4;3;1;3;1;144
+"Escolaridade";"Sul";"Atual";4;4;0;4;0;140
+"Escolaridade";"Sul";"Restrita_10_12";4;4;0;4;0;140
+"Privação de coleta de lixo";"Centro-Oeste";"Atual";4;3;1;1;3;42
+"Privação de coleta de lixo";"Centro-Oeste";"Restrita_10_12";4;4;0;0;4;42
+"Privação de coleta de lixo";"Nordeste";"Atual";4;3;1;1;3;76
+"Privação de coleta de lixo";"Nordeste";"Restrita_10_12";4;3;1;1;3;76
+"Privação de coleta de lixo";"Norte";"Atual";4;1;3;3;1;9
+"Privação de coleta de lixo";"Norte";"Restrita_10_12";4;1;3;3;1;9
+"Privação de coleta de lixo";"Sudeste";"Atual";4;1;3;3;1;117
+"Privação de coleta de lixo";"Sudeste";"Restrita_10_12";4;3;1;1;3;117
+"Privação de coleta de lixo";"Sul";"Atual";4;3;1;1;3;97
+"Privação de coleta de lixo";"Sul";"Restrita_10_12";4;3;1;1;3;97
+"Privação de esgotamento";"Centro-Oeste";"Atual";4;3;1;1;3;30
+"Privação de esgotamento";"Centro-Oeste";"Restrita_10_12";4;3;1;1;3;30
+"Privação de esgotamento";"Nordeste";"Atual";4;2;2;2;2;43
+"Privação de esgotamento";"Nordeste";"Restrita_10_12";4;2;2;2;2;43
+"Privação de esgotamento";"Norte";"Atual";4;1;3;3;1;4
+"Privação de esgotamento";"Norte";"Restrita_10_12";4;1;3;3;1;4
+"Privação de esgotamento";"Sudeste";"Atual";4;2;2;2;2;44
+"Privação de esgotamento";"Sudeste";"Restrita_10_12";4;4;0;0;4;44
+"Privação de esgotamento";"Sul";"Atual";4;0;4;4;0;170
+"Privação de esgotamento";"Sul";"Restrita_10_12";4;0;4;4;0;170
+"Privação de água";"Centro-Oeste";"Atual";4;3;1;1;3;46
+"Privação de água";"Centro-Oeste";"Restrita_10_12";4;3;1;1;3;46
+"Privação de água";"Nordeste";"Atual";4;4;0;0;4;214
+"Privação de água";"Nordeste";"Restrita_10_12";4;4;0;0;4;214
+"Privação de água";"Norte";"Atual";4;2;2;2;2;11
+"Privação de água";"Norte";"Restrita_10_12";4;2;2;2;2;11
+"Privação de água";"Sudeste";"Atual";4;4;0;0;4;200
+"Privação de água";"Sudeste";"Restrita_10_12";4;4;0;0;4;200
+"Privação de água";"Sul";"Atual";4;4;0;0;4;178
+"Privação de água";"Sul";"Restrita_10_12";4;4;0;0;4;178
+"Renda";"Centro-Oeste";"Atual";4;2;2;2;2;2
+"Renda";"Centro-Oeste";"Restrita_10_12";4;3;1;3;1;2
+"Renda";"Nordeste";"Atual";4;3;1;3;1;13
+"Renda";"Nordeste";"Restrita_10_12";4;3;1;3;1;13
+"Renda";"Norte";"Atual";4;2;2;2;2;6
+"Renda";"Norte";"Restrita_10_12";4;2;2;2;2;6
+"Renda";"Sudeste";"Atual";4;3;1;3;1;23
+"Renda";"Sudeste";"Restrita_10_12";4;4;0;4;0;23
+"Renda";"Sul";"Atual";0;0;0;0;0;0
+"Renda";"Sul";"Restrita_10_12";0;0;0;0;0;0

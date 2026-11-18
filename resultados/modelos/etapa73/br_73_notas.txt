@@ -1,0 +1,13 @@
+Renda: campo renda_pc_media_2022 da base da etapa 55.
+População: referência de 2022 utilizada na base dos modelos.
+Percentis calculados entre municípios, sem ponderação populacional.
+Não são percentis da distribuição individual de renda dos residentes.
+Porte populacional classificado exclusivamente em 2022.
+Quintis nacionais anteriores preservados.
+Grupos vazios têm zero municípios e estatísticas de renda ausentes.
+Grupos pequenos podem ter percentis pouco informativos.
+Dispersão da renda não demonstra ausência de confundimento.
+Categorias amplas de porte podem conter diferenças populacionais importantes.
+Esta etapa não define automaticamente um contraste ajustado.
+Nenhum desfecho foi usado na seleção ou descrição dos grupos.
+Nenhum modelo ajustado e nenhuma base original modificada.

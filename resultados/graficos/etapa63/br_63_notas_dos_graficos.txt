@@ -1,0 +1,14 @@
+Quintis nacionais fixados em 2022: Q1 = menor valor; Q5 = maior valor do indicador. 
+Fontes: SINAN nacional, população MS e indicadores IBGE. 
+Ausências verificadas tratadas como zero registros na fonte consultada; não comprovam ausência de transmissão. 
+Linha cinza: amplitude entre as taxas dos grupos, não IC. Resultados descritivos, sem ajuste. 
+Permanecem as ressalvas de cobertura do ES e de compatibilização territorial do DF e MT.
+Figuras nacionais: escala comum aos seis indicadores e dois numeradores.
+Figuras regionais: escala comum dentro de cada indicador,
+incluindo Brasil, regiões, quatro anos e dois numeradores.
+As escalas podem diferir entre indicadores nas figuras regionais.
+Posições não foram deslocadas: pontos coincidentes podem se sobrepor.
+Consultar a tabela de apoio para valores exatos.
+As figuras representam os cinco quintis, não somente os extremos.
+Tamanho municipal pequeno não motivou exclusão automática.
+Nenhuma taxa foi recalculada nesta etapa.

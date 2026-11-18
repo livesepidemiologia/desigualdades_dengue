@@ -1,0 +1,15 @@
+ETAPA 37 — CONFERÊNCIA MUNICIPAL DO ES
+Processamento: 2026-10-27
+Nenhuma data foi corrigida e nenhum registro foi excluído.
+Ausência de linha municipal permanece NA.
+Intervalo = data de notificação menos data de diagnóstico.
+Faixas de intervalo são categorias descritivas.
+Marcadores de revisão não constituem diagnóstico de erro.
+Diagnóstico anterior a 2020 é sinalizado para inspeção.
+Intervalo absoluto maior que 365 dias é sinalizado.
+Notificação anterior ao diagnóstico é sinalizada.
+Notificação anterior pode refletir investigação posterior.
+Comparação municipal utiliza anos civis.
+Percentual da diferença usa a contagem por notificação.
+Denominador zero ou ausente produz percentual NA.
+Sem integração ao SINAN e sem cálculo de incidência.

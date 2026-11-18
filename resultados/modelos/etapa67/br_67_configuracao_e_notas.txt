@@ -1,0 +1,63 @@
+Nenhum novo modelo foi ajustado.
+Nenhuma observação foi excluída ou reclassificada.
+As simulações existentes da etapa 66 foram reutilizadas.
+Intervalos de 95% são quantis das estatísticas simuladas nos parâmetros ajustados; não incorporam toda a incerteza da estimação dos parâmetros.
+As comparações por grupos são exploratórias. Grupos fora dos intervalos não constituem, isoladamente, evidência confirmatória após múltiplas comparações.
+Correlação residual entre anos é descritiva. Não substituir por um teste temporal único com anos repetidos de municípios diferentes.
+Com quatro anos por município, há informação limitada para caracterizar estruturas temporais complexas.
+Versões atuais não comprovam as versões nem o tratamento dos efeitos aleatórios usados ao criar simulações antigas.
+
+List of 2
+ $ atual_M3   :List of 10
+  ..$ modelo             : chr "atual_M3"
+  ..$ arquivo_modelo     : chr "resultados/modelos/etapa66/br_66_modelo_atual_M3.rds"
+  ..$ md5_modelo         : chr "6f7810be182318b9a7177788729f8c78"
+  ..$ arquivo_simulacao  : chr "resultados/modelos/etapa66/br_66_simulacoes_atual_M3.rds"
+  ..$ numero_simulacoes  : int 500
+  ..$ formula_condicional: chr "casos ~ renda * ano_fator + regiao * ano_fator + offset(log_populacao) +      (1 | municipio)"
+  ..$ formula_dispersao  : chr "~ano_fator"
+  ..$ chamada_modelo     : chr [1:5] "glmmTMB::glmmTMB(formula = casos ~ renda * ano_fator + regiao * " "    ano_fator + offset(log_populacao) + (1 | municipio), data = dados_modelo, " "    family = glmmTMB::nbinom2(link = \"log\"), dispformula = ~ano_fator, " "    na.action = stats::na.fail, control = glmmTMB::glmmTMBControl(optCtrl = list(iter.max = 10000, " ...
+  ..$ chamada_simulacao  : chr "Chamada não armazenada no objeto."
+  ..$ observacao         : chr "Não inferir a configuração condicional dos efeitos aleatórios apenas pelas versões atualmente instaladas. Consu"| __truncated__
+ $ restrito_M3:List of 10
+  ..$ modelo             : chr "restrito_M3"
+  ..$ arquivo_modelo     : chr "resultados/modelos/etapa66/br_66_modelo_restrito_M3.rds"
+  ..$ md5_modelo         : chr "8aec116810f6885b252949b86e0f2ab7"
+  ..$ arquivo_simulacao  : chr "resultados/modelos/etapa66/br_66_simulacoes_restrito_M3.rds"
+  ..$ numero_simulacoes  : int 500
+  ..$ formula_condicional: chr "casos ~ renda * ano_fator + regiao * ano_fator + offset(log_populacao) +      (1 | municipio)"
+  ..$ formula_dispersao  : chr "~ano_fator"
+  ..$ chamada_modelo     : chr [1:5] "glmmTMB::glmmTMB(formula = casos ~ renda * ano_fator + regiao * " "    ano_fator + offset(log_populacao) + (1 | municipio), data = dados_modelo, " "    family = glmmTMB::nbinom2(link = \"log\"), dispformula = ~ano_fator, " "    na.action = stats::na.fail, control = glmmTMB::glmmTMBControl(optCtrl = list(iter.max = 10000, " ...
+  ..$ chamada_simulacao  : chr "Chamada não armazenada no objeto."
+  ..$ observacao         : chr "Não inferir a configuração condicional dos efeitos aleatórios apenas pelas versões atualmente instaladas. Consu"| __truncated__
+
+$fittedModel
+
+
+$n
+[1] 250
+
+$simulateREs
+c("conditional", "unconditional", "user-specified")
+
+$refit
+[1] FALSE
+
+$integerResponse
+NULL
+
+$plot
+[1] FALSE
+
+$seed
+[1] 123
+
+$method
+c("PIT", "traditional")
+
+$rotation
+NULL
+
+$...
+
+

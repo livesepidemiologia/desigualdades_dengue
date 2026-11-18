@@ -1,0 +1,14 @@
+Contagem de observações obtida diretamente do model.frame.
+Modelos recuperados conferidos contra a base e especificação.
+Nenhum modelo declarado final.
+Não comparar AIC/BIC entre numeradores diferentes.
+Simulações condicionais aos efeitos aleatórios estimados.
+Limites dos grupos: percentis 2,5 e 97,5 dos totais simulados.
+Esses limites não incorporam toda a incerteza dos parâmetros.
+Calibração na amostra de ajuste; não é validação externa.
+Erro absoluto percentual calculado sobre totais agrupados.
+Valor p exibido como zero não é probabilidade literalmente zero.
+Convergência não comprova adequação estatística.
+Dependência espacial e temporal não avaliada nesta etapa.
+Falhas de diagnóstico ou de gráficos são registradas.
+Nenhuma contagem observada foi substituída por simulação.

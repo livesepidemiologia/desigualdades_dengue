@@ -1,0 +1,16 @@
+Nenhum modelo novo foi ajustado.
+Nenhum dado observado foi modificado.
+Contrastes calculados por diferenças da matriz de desenho.
+Os termos de interação renda–ano foram considerados.
+Variância calculada com a matriz completa de covariância.
+IC95% de Wald, pontuais e sem ajuste por multiplicidade.
+Intervalos dependem das suposições dos modelos.
+Não incorporam a incerteza da seleção exploratória de modelos.
+Razões são condicionais à estrutura dos modelos.
+Não são razões marginais das taxas nacionais agregadas.
+Associações municipais não demonstram efeitos individuais.
+Estabilidade entre modelos não comprova ausência de viés.
+Mudança percentual da razão de taxas não é percentual de casos explicado.
+O contraste comum entre regiões é uma suposição dos modelos.
+Estes contrastes não devem ser interpretados como estimativas específicas de cada região.
+Estimativas e intervalos permanecem provisórios.

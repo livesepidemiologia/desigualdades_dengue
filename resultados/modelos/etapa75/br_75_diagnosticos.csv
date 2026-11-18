@@ -1,0 +1,3 @@
+"modelo";"zeros_observados";"zeros_simulados_media";"razao_zeros";"estatistica_dispersao";"p_uniformidade";"p_dispersao";"p_zeros";"situacao"
+"atual_RC1";1636;1961,78;0,833936527031573;0,456820292566808;4,32064183925292e-28;0,084;0;"Calculado"
+"restrito_RC1";2916;3238,688;0,900364592081732;0,520445720713955;1,43172760036877e-25;0,124;0;"Calculado"

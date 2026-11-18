@@ -1,0 +1,30 @@
+ESPECIFICAÇÃO PLANEJADA
+
+Numerador atual:
+casos_atual ~ renda_log2_c * regiao * ano_fator + (pop_s1 + pop_s2 + pop_s3) * ano_fator + offset(log_populacao) + (1 | municipio)
+
+Numerador restrito:
+casos_restrito ~ renda_log2_c * regiao * ano_fator + (pop_s1 + pop_s2 + pop_s3) * ano_fator + offset(log_populacao) + (1 | municipio)
+
+Dispersão: ~ ano_fator + regiao
+
+Especificação exploratória; nenhum modelo ajustado nesta etapa.
+Renda de 2022 fixa nos quatro anos.
+Transformação: log2(renda / mediana regional de 2022).
+A centralização é uma reparametrização; não cria sobreposição.
+Associação log-linear na renda transformada, por região e ano.
+A forma funcional da renda precisará ser avaliada.
+Uma unidade em log2 corresponde a duplicação da renda.
+Isso não autoriza interpretar duplicações fora do suporte observado.
+Não foi definido um contraste nacional único de renda.
+Spline populacional preservada da etapa 68.
+A curva populacional varia por ano e é compartilhada entre regiões.
+Essa estrutura de ajuste populacional também é uma hipótese.
+Família planejada: NB2, ligação log; REML = FALSE.
+Dispersão planejada: ano_fator + regiao; ziformula = ~0.
+Intercepto aleatório municipal e offset log da população anual.
+Posto completo não comprova comparabilidade nem adequação estatística.
+As duas definições do numerador serão analisadas separadamente.
+Nenhuma informação de dengue foi usada para definir a transformação.
+Permanecem as limitações de cobertura, território e dependência residual.
+A análise não identifica efeito causal nem associação individual.

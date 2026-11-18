@@ -1,0 +1,10 @@
+﻿"ano_arquivo";"ano_notificacao";"registros";"casos_provaveis_operacional";"registros_classificacao_10_12";"ano_diferente_do_arquivo";"fora_periodo_planejado"
+"2022";"2022";"1405095";"1405095";"1254238";FALSE;FALSE
+"2023";"2023";"1645276";"1645276";"1426131";FALSE;FALSE
+"2023";"2024";"680";"680";"642";TRUE;FALSE
+"2024";"2023";"284";"284";"219";TRUE;FALSE
+"2024";"2024";"6564163";"6564163";"6013663";FALSE;FALSE
+"2024";"2025";"477";"477";"477";TRUE;FALSE
+"2025";"2024";"2282";"2282";"1959";TRUE;FALSE
+"2025";"2025";"1633875";"1633875";"1474930";FALSE;FALSE
+"2025";"2026";"7058";"7058";"5384";TRUE;TRUE

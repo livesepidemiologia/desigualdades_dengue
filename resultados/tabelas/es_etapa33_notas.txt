@@ -1,0 +1,11 @@
+ETAPA 33 — REPETIÇÕES E RESIDÊNCIA
+Data de processamento: 2026-10-27
+Nenhum registro foi excluído.
+Nenhum número de notificação foi exportado.
+Coincidência nos campos selecionados não comprova igualdade em todas as colunas do arquivo.
+Códigos municipais conferidos por correspondência exata de 6 ou 7 dígitos.
+Existência do código na série populacional não certifica denominador disponível em cada ano.
+UF declarada e UF do código foram comparadas.
+Não foi adotada correção automática de residência.
+A sobreposição com o SINAN continua pendente.
+Base principal preservada.

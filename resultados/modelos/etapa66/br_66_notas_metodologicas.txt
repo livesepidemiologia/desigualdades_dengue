@@ -1,0 +1,16 @@
+Comparação exploratória de especificações predefinidas.
+M1: associação da renda comum aos anos; dispersão constante.
+M2: renda por ano; dispersão constante.
+M3: renda por ano; dispersão por ano.
+Todos mantêm região por ano, offset populacional e intercepto municipal.
+A associação da renda continua comum às regiões dentro de cada ano.
+Todos usam a mesma base de 22.280 observações.
+AIC e BIC só são comparáveis dentro do mesmo numerador.
+Menor AIC/BIC não comprova adequação dos resíduos.
+Convergência e Hessiana positiva são condições numéricas,
+não garantias de validade epidemiológica.
+Nenhuma seleção automática de modelo foi realizada.
+Não foram excluídos municípios nem acrescentada inflação de zeros.
+Dependência espacial e temporal residual permanece a avaliar.
+Não interpretar efeitos principais de renda isoladamente
+como razões válidas para todos os anos em M2/M3.

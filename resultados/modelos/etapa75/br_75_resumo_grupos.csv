@@ -1,0 +1,13 @@
+"modelo";"agrupamento";"estatistica";"grupos";"abaixo";"dentro";"acima";"observado_total";"erro_absoluto_total";"erro_absoluto_percentual"
+"atual_RC1";"porte_ano";"Registros";20;1;11;8;11249597;1520726,53;13,5180534022685
+"atual_RC1";"porte_ano";"Zeros";20;12;8;0;1636;343,464;20,9941320293399
+"atual_RC1";"regiao_ano";"Registros";20;1;16;3;11249597;1619650,914;14,3974127606527
+"atual_RC1";"regiao_ano";"Zeros";20;9;11;0;1636;339,592;20,7574572127139
+"atual_RC1";"renda_ano";"Registros";20;1;13;6;11249597;1425714,902;12,6734753431612
+"atual_RC1";"renda_ano";"Zeros";20;9;10;1;1636;385,704;23,5760391198044
+"restrito_RC1";"porte_ano";"Registros";20;3;10;7;10170747;1631669,74;16,0427718829305
+"restrito_RC1";"porte_ano";"Zeros";20;12;7;1;2916;431,724;14,8053497942387
+"restrito_RC1";"regiao_ano";"Registros";20;0;17;3;10170747;1601288,696;15,7440618275138
+"restrito_RC1";"regiao_ano";"Zeros";20;9;11;0;2916;367,924;12,6174211248285
+"restrito_RC1";"renda_ano";"Registros";20;2;13;5;10170747;1531258,976;15,0555212512906
+"restrito_RC1";"renda_ano";"Zeros";20;10;9;1;2916;418,044;14,3362139917695

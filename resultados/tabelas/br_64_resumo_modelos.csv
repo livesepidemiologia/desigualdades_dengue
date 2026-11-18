@@ -1,0 +1,5 @@
+"modelo";"definicao";"especificacao";"convergencia";"hessiana_positiva";"apto_extracao";"n_observacoes";"AIC";"mensagem"
+"atual_M0";"atual";"M0";0;TRUE;TRUE;22280;246218,566286287;"relative convergence (4)"
+"atual_M1";"atual";"M1";0;TRUE;TRUE;22280;238600,38815146;"relative convergence (4)"
+"restrito_M0";"restrito";"M0";0;TRUE;TRUE;22280;228178,040451649;"relative convergence (4)"
+"restrito_M1";"restrito";"M1";0;TRUE;TRUE;22280;221554,86020377;"relative convergence (4)"

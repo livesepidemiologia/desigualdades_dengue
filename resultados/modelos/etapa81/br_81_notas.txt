@@ -1,0 +1,23 @@
+Análise exploratória; nenhum modelo declarado final.
+Nenhum modelo ajustado ou atualizado nesta etapa.
+Contraste: P75 versus P25 da renda municipal por região.
+Percentis municipais de 2022 fixos nos quatro anos.
+Percentis sem ponderação populacional; quantile(type = 7).
+Percentis interpolados podem não coincidir com um município específico.
+São percentis da renda média municipal, não da renda individual.
+Cada região tem valores e amplitudes de renda próprios.
+RT entre regiões não representa necessariamente o mesmo incremento de renda.
+Contraste condicional do RC1, mantendo demais covariáveis iguais.
+Cálculo: exp(L beta); variância de L beta = L V L'.
+Offset e intercepto municipal se cancelam neste contraste.
+Não é uma razão de taxas brutas ou padronizadas marginalmente.
+IC95% pontuais de Wald, sem correção por multiplicidade.
+ICs dependem da especificação e covariância dos modelos.
+ICs não corrigem má especificação ou dependência residual não modelada.
+Percentis de referência tratados como fixos.
+Suporte marginal da renda não garante suporte conjunto das covariáveis.
+RC1 pressupõe associação log-linear na renda log2 em cada região-ano.
+Comparação entre numeradores descritiva, sem teste de diferença.
+Os dois numeradores usam registros relacionados; não são independentes.
+Nenhuma interpretação causal ou individual é autorizada.
+Permanecem limitações de cobertura e compatibilização territorial.

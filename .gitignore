@@ -1,0 +1,18 @@
+# Sessão do R e RStudio
+.RData
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
+# Dados não redistribuídos (microdados e bases intermediárias)
+dados_brutos/
+dados_tratados/
+
+# Versão antiga duplicada
+82 — Medidas-resumo de desigualdade.R
+
+# Arquivos temporários
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+M3 reutilizado; M4 ajustado com spline natural de 3 graus.
+A relação entre log da população e taxa varia por ano em M4.
+Offset populacional e dispersão por ano preservados.
+Simulações condicionais aos efeitos aleatórios estimados.
+Nenhum município excluído nesta etapa.
+AIC e BIC comparados apenas dentro da mesma definição.
+Intervalos dos grupos são quantis das simulações.
+Intervalos não incorporam toda a incerteza dos parâmetros.
+Diagnósticos por grupos são exploratórios.
+P-valor simulado igual a zero não significa probabilidade nula.
+Nenhum modelo foi declarado final.
+Porte populacional não equivale a densidade demográfica.
+As comparações são feitas nos dados usados para o ajuste.

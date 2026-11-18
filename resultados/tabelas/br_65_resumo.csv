@@ -1,0 +1,3 @@
+"modelo";"observacoes";"simulacoes";"zeros_observados";"zeros_simulados_media";"zeros_simulados_p025";"zeros_simulados_p975";"razao_zeros_observados_simulados";"estatistica_dispersao";"p_uniformidade";"p_dispersao";"p_zeros";"p_outliers_bootstrap"
+"atual_M1";22280;500;1636;1932,156;1850;2005;0,84672252136991;0,414563199687794;5,25027906395086e-26;0,044;0;0
+"restrito_M1";22280;500;2916;3168,01;3084,475;3263,625;0,92045163998851;0,317288784543946;2,54222136492937e-23;0,016;0;0

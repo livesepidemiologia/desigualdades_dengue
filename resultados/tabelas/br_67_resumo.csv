@@ -1,0 +1,13 @@
+"modelo";"agrupamento";"estatistica";"grupos";"abaixo";"dentro";"acima"
+"atual_M3";"Porte populacional e ano";"Registros";20;3;10;7
+"atual_M3";"Porte populacional e ano";"Zeros";20;13;7;0
+"atual_M3";"Região e ano";"Registros";20;2;15;3
+"atual_M3";"Região e ano";"Zeros";20;12;7;1
+"atual_M3";"Renda e ano";"Registros";20;3;12;5
+"atual_M3";"Renda e ano";"Zeros";20;9;11;0
+"restrito_M3";"Porte populacional e ano";"Registros";20;4;9;7
+"restrito_M3";"Porte populacional e ano";"Zeros";20;11;9;0
+"restrito_M3";"Região e ano";"Registros";20;2;15;3
+"restrito_M3";"Região e ano";"Zeros";20;9;10;1
+"restrito_M3";"Renda e ano";"Registros";20;3;12;5
+"restrito_M3";"Renda e ano";"Zeros";20;10;10;0

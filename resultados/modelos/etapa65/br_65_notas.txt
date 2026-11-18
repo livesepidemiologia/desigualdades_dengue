@@ -1,0 +1,13 @@
+Diagnósticos dos modelos M1 da etapa 64, sem novo ajuste.
+Simulações realizadas pelo método padrão de DHARMa/glmmTMB
+da versão registrada; não foram forçadas a efeitos aleatórios fixos.
+Razão de zeros >1: mais zeros observados que esperados.
+Razão de zeros <1: menos zeros observados que esperados.
+Os percentis dos zeros simulados são referências preditivas,
+não intervalos de confiança da quantidade observada.
+Resíduos uniformes têm média e mediana esperadas próximas de 0,5.
+Resumos por estrato são descritivos, não testes independentes.
+P-valores simulados dependem do número de simulações.
+Outlier de simulação não significa erro no registro.
+Nenhum município foi excluído.
+Dependência espacial e temporal residual ainda não foi testada.

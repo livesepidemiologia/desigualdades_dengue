@@ -1,0 +1,6 @@
+"tipo";"municipios";"pop_2025";"casos";"pessoas_ano";"pop_milhoes";"pct_casos";"taxa";"ufs";"regioes"
+"1. Duplo ônus: vulnerabilidade alta e incidência alta";191;1607853;174001;6442811;1,607853;1,54673096289583;2700,70005157687;"MG (80); BA (23); PR (21); GO (14); RS (9)";"Sudeste (44%); Sul (19%)"
+"2. Condição favorável e incidência alta";1154;59305071;7430043;235173850;59,305071;66,047192623878;3159,38315420698;"SP (441); MG (349); PR (159); GO (74); RS (35)";"Sudeste (72%); Sul (20%)"
+"3. Vulnerabilidade alta e incidência baixa";939;17722304;62523;70677821;17,722304;0,555779909271417;88,4619801733842;"MA (162); PI (111); PB (90); BA (86); CE (85)";"Nordeste (75%); Norte (18%)"
+"4. Condição favorável e incidência baixa";327;28524752;115822;113224060;28,524752;1,0295657702227;102,294512314785;"RS (127); SC (65); BA (25); PR (20); PE (15)";"Sul (65%); Nordeste (26%)"
+"5. Demais combinações";2959;106255180;3467208;423038509;106,25518;30,8207307337321;819,596307720534;"MG (418); RS (289); BA (280); SP (200); PR (189)";"Nordeste (33%); Sudeste (25%)"

@@ -1,0 +1,5 @@
+"modelo";"definicao";"especificacao";"convergencia";"hessiana_positiva";"apto_comparacao";"observacoes";"parametros";"AIC";"BIC";"delta_AIC";"delta_BIC"
+"atual_M3";"atual";"M3";0;TRUE;TRUE;22280;41;237804,58558627;238133,054818725;320,798744280619;224,66140795211
+"atual_M4";"atual";"M4";0;TRUE;TRUE;22280;53;237483,786841989;237908,393410773;0;0
+"restrito_M3";"restrito";"M3";0;TRUE;TRUE;22280;41;220815,751252975;221144,220485431;233,862437629374;137,725101300864
+"restrito_M4";"restrito";"M4";0;TRUE;TRUE;22280;53;220581,888815346;221006,49538413;0;0

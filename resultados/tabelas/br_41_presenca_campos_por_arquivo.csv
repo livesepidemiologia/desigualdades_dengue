@@ -1,0 +1,71 @@
+﻿"fonte";"arquivo";"componente";"campo_candidato";"presente"
+"SINAN nacional";"DENGBR22.csv";"Número de notificação";"NU_NOTIFIC";FALSE
+"SINAN nacional";"DENGBR22.csv";"Data de notificação";"DT_NOTIFIC";TRUE
+"SINAN nacional";"DENGBR22.csv";"Município de notificação";"ID_MUNICIP";TRUE
+"SINAN nacional";"DENGBR22.csv";"Unidade notificadora";"ID_UNIDADE";TRUE
+"SINAN nacional";"DENGBR22.csv";"Município de residência";"ID_MN_RESI";TRUE
+"SINAN nacional";"DENGBR22.csv";"Sexo";"CS_SEXO";TRUE
+"SINAN nacional";"DENGBR22.csv";"Classificação final";"CLASSI_FIN";TRUE
+"SINAN nacional";"DENGBR22.csv";"Critério de classificação";"CRITERIO";TRUE
+"SINAN nacional";"DENGBR22.csv";"Evolução";"EVOLUCAO";TRUE
+"SINAN nacional";"DENGBR22.csv";"Sistema de origem";"TP_SISTEMA";TRUE
+"SINAN nacional";"DENGBR23.csv";"Número de notificação";"NU_NOTIFIC";FALSE
+"SINAN nacional";"DENGBR23.csv";"Data de notificação";"DT_NOTIFIC";TRUE
+"SINAN nacional";"DENGBR23.csv";"Município de notificação";"ID_MUNICIP";TRUE
+"SINAN nacional";"DENGBR23.csv";"Unidade notificadora";"ID_UNIDADE";TRUE
+"SINAN nacional";"DENGBR23.csv";"Município de residência";"ID_MN_RESI";TRUE
+"SINAN nacional";"DENGBR23.csv";"Sexo";"CS_SEXO";TRUE
+"SINAN nacional";"DENGBR23.csv";"Classificação final";"CLASSI_FIN";TRUE
+"SINAN nacional";"DENGBR23.csv";"Critério de classificação";"CRITERIO";TRUE
+"SINAN nacional";"DENGBR23.csv";"Evolução";"EVOLUCAO";TRUE
+"SINAN nacional";"DENGBR23.csv";"Sistema de origem";"TP_SISTEMA";TRUE
+"SINAN nacional";"DENGBR24.csv";"Número de notificação";"NU_NOTIFIC";FALSE
+"SINAN nacional";"DENGBR24.csv";"Data de notificação";"DT_NOTIFIC";TRUE
+"SINAN nacional";"DENGBR24.csv";"Município de notificação";"ID_MUNICIP";TRUE
+"SINAN nacional";"DENGBR24.csv";"Unidade notificadora";"ID_UNIDADE";TRUE
+"SINAN nacional";"DENGBR24.csv";"Município de residência";"ID_MN_RESI";TRUE
+"SINAN nacional";"DENGBR24.csv";"Sexo";"CS_SEXO";TRUE
+"SINAN nacional";"DENGBR24.csv";"Classificação final";"CLASSI_FIN";TRUE
+"SINAN nacional";"DENGBR24.csv";"Critério de classificação";"CRITERIO";TRUE
+"SINAN nacional";"DENGBR24.csv";"Evolução";"EVOLUCAO";TRUE
+"SINAN nacional";"DENGBR24.csv";"Sistema de origem";"TP_SISTEMA";TRUE
+"SINAN nacional";"DENGBR25.csv";"Número de notificação";"NU_NOTIFIC";FALSE
+"SINAN nacional";"DENGBR25.csv";"Data de notificação";"DT_NOTIFIC";TRUE
+"SINAN nacional";"DENGBR25.csv";"Município de notificação";"ID_MUNICIP";TRUE
+"SINAN nacional";"DENGBR25.csv";"Unidade notificadora";"ID_UNIDADE";TRUE
+"SINAN nacional";"DENGBR25.csv";"Município de residência";"ID_MN_RESI";TRUE
+"SINAN nacional";"DENGBR25.csv";"Sexo";"CS_SEXO";TRUE
+"SINAN nacional";"DENGBR25.csv";"Classificação final";"CLASSI_FIN";TRUE
+"SINAN nacional";"DENGBR25.csv";"Critério de classificação";"CRITERIO";TRUE
+"SINAN nacional";"DENGBR25.csv";"Evolução";"EVOLUCAO";TRUE
+"SINAN nacional";"DENGBR25.csv";"Sistema de origem";"TP_SISTEMA";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Número de notificação";"NUM_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Data de notificação";"DATA_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Município de notificação";"CODIGO_IBGE_UNIDADE";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Unidade notificadora";"CNES";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Município de residência";"IBGE_CODE_PACIENTE";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Sexo";"SEXO";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Classificação final";"C_CLASSIFIC";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Critério de classificação";"C_CRIT_CONF_DESC";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Evolução";"C_EVOLUC_CASO";TRUE
+"e-SUS VS estadual";"dengue_2020_2022.csv";"Sistema de origem";NA;NA
+"e-SUS VS estadual";"DENGUE_2023.csv";"Número de notificação";"NUM_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Data de notificação";"DATA_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Município de notificação";"CODIGO_IBGE_UNIDADE";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Unidade notificadora";"CNES";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Município de residência";"IBGE_CODE_PACIENTE";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Sexo";"SEXO";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Classificação final";"C_CLASSIFIC";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Critério de classificação";"C_CRIT_CONF_DESC";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Evolução";"C_EVOLUC_CASO";TRUE
+"e-SUS VS estadual";"DENGUE_2023.csv";"Sistema de origem";NA;NA
+"e-SUS VS estadual";"DENGUE_2024.csv";"Número de notificação";"NUM_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Data de notificação";"DATA_NOTIFICACAO";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Município de notificação";"CODIGO_IBGE_UNIDADE";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Unidade notificadora";"CNES";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Município de residência";"IBGE_CODE_PACIENTE";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Sexo";"SEXO";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Classificação final";"C_CLASSIFIC";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Critério de classificação";"C_CRIT_CONF_DESC";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Evolução";"C_EVOLUC_CASO";TRUE
+"e-SUS VS estadual";"DENGUE_2024.csv";"Sistema de origem";NA;NA

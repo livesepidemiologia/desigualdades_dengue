@@ -1,0 +1,49 @@
+"estratificador";"ano";"definicao";"direcao_brasil";"regioes_estimaveis";"mesma_direcao";"direcao_oposta";"igualdade";"nao_estimaveis"
+"Densidade demográfica";2022;"Atual";"Q5 menor que Q1";5;2;3;0;0
+"Densidade demográfica";2022;"Restrita_10_12";"Q5 menor que Q1";5;2;3;0;0
+"Densidade demográfica";2023;"Atual";"Q5 maior que Q1";5;3;2;0;0
+"Densidade demográfica";2023;"Restrita_10_12";"Q5 maior que Q1";5;3;2;0;0
+"Densidade demográfica";2024;"Atual";"Q5 maior que Q1";5;2;3;0;0
+"Densidade demográfica";2024;"Restrita_10_12";"Q5 maior que Q1";5;3;2;0;0
+"Densidade demográfica";2025;"Atual";"Q5 maior que Q1";5;3;2;0;0
+"Densidade demográfica";2025;"Restrita_10_12";"Q5 maior que Q1";5;3;2;0;0
+"Escolaridade";2022;"Atual";"Q5 maior que Q1";5;4;1;0;0
+"Escolaridade";2022;"Restrita_10_12";"Q5 maior que Q1";5;5;0;0;0
+"Escolaridade";2023;"Atual";"Q5 maior que Q1";5;3;2;0;0
+"Escolaridade";2023;"Restrita_10_12";"Q5 maior que Q1";5;4;1;0;0
+"Escolaridade";2024;"Atual";"Q5 maior que Q1";5;3;2;0;0
+"Escolaridade";2024;"Restrita_10_12";"Q5 maior que Q1";5;4;1;0;0
+"Escolaridade";2025;"Atual";"Q5 maior que Q1";5;4;1;0;0
+"Escolaridade";2025;"Restrita_10_12";"Q5 maior que Q1";5;4;1;0;0
+"Privação de coleta de lixo";2022;"Atual";"Q5 menor que Q1";5;4;1;0;0
+"Privação de coleta de lixo";2022;"Restrita_10_12";"Q5 menor que Q1";5;4;1;0;0
+"Privação de coleta de lixo";2023;"Atual";"Q5 menor que Q1";5;3;2;0;0
+"Privação de coleta de lixo";2023;"Restrita_10_12";"Q5 menor que Q1";5;4;1;0;0
+"Privação de coleta de lixo";2024;"Atual";"Q5 menor que Q1";5;1;4;0;0
+"Privação de coleta de lixo";2024;"Restrita_10_12";"Q5 menor que Q1";5;2;3;0;0
+"Privação de coleta de lixo";2025;"Atual";"Q5 menor que Q1";5;3;2;0;0
+"Privação de coleta de lixo";2025;"Restrita_10_12";"Q5 menor que Q1";5;4;1;0;0
+"Privação de esgotamento";2022;"Atual";"Q5 menor que Q1";5;4;1;0;0
+"Privação de esgotamento";2022;"Restrita_10_12";"Q5 menor que Q1";5;4;1;0;0
+"Privação de esgotamento";2023;"Atual";"Q5 menor que Q1";5;2;3;0;0
+"Privação de esgotamento";2023;"Restrita_10_12";"Q5 menor que Q1";5;3;2;0;0
+"Privação de esgotamento";2024;"Atual";"Q5 menor que Q1";5;1;4;0;0
+"Privação de esgotamento";2024;"Restrita_10_12";"Q5 menor que Q1";5;2;3;0;0
+"Privação de esgotamento";2025;"Atual";"Q5 menor que Q1";5;1;4;0;0
+"Privação de esgotamento";2025;"Restrita_10_12";"Q5 menor que Q1";5;1;4;0;0
+"Privação de água";2022;"Atual";"Q5 menor que Q1";5;5;0;0;0
+"Privação de água";2022;"Restrita_10_12";"Q5 menor que Q1";5;5;0;0;0
+"Privação de água";2023;"Atual";"Q5 menor que Q1";5;5;0;0;0
+"Privação de água";2023;"Restrita_10_12";"Q5 menor que Q1";5;5;0;0;0
+"Privação de água";2024;"Atual";"Q5 menor que Q1";5;4;1;0;0
+"Privação de água";2024;"Restrita_10_12";"Q5 menor que Q1";5;4;1;0;0
+"Privação de água";2025;"Atual";"Q5 menor que Q1";5;3;2;0;0
+"Privação de água";2025;"Restrita_10_12";"Q5 menor que Q1";5;3;2;0;0
+"Renda";2022;"Atual";"Q5 maior que Q1";4;4;0;0;1
+"Renda";2022;"Restrita_10_12";"Q5 maior que Q1";4;4;0;0;1
+"Renda";2023;"Atual";"Q5 maior que Q1";4;2;2;0;1
+"Renda";2023;"Restrita_10_12";"Q5 maior que Q1";4;4;0;0;1
+"Renda";2024;"Atual";"Q5 maior que Q1";4;1;3;0;1
+"Renda";2024;"Restrita_10_12";"Q5 maior que Q1";4;1;3;0;1
+"Renda";2025;"Atual";"Q5 maior que Q1";4;3;1;0;1
+"Renda";2025;"Restrita_10_12";"Q5 maior que Q1";4;3;1;0;1
