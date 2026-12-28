@@ -1,0 +1,55 @@
+"estratificador";"tercil_social";"tercil_incidencia";"municipios";"pct_no_tercil_social"
+"Densidade demográfica";1;1;657;35,4
+"Densidade demográfica";1;2;577;31,1
+"Densidade demográfica";1;3;623;33,5
+"Densidade demográfica";2;1;587;31,6
+"Densidade demográfica";2;2;576;31
+"Densidade demográfica";2;3;694;37,4
+"Densidade demográfica";3;1;613;33
+"Densidade demográfica";3;2;704;37,9
+"Densidade demográfica";3;3;539;29
+"Escolaridade";1;1;374;20,1
+"Escolaridade";1;2;545;29,3
+"Escolaridade";1;3;938;50,5
+"Escolaridade";2;1;554;29,8
+"Escolaridade";2;2;648;34,9
+"Escolaridade";2;3;655;35,3
+"Escolaridade";3;1;929;50,1
+"Escolaridade";3;2;664;35,8
+"Escolaridade";3;3;263;14,2
+"Privação de coleta de lixo";1;1;401;21,6
+"Privação de coleta de lixo";1;2;525;28,3
+"Privação de coleta de lixo";1;3;931;50,1
+"Privação de coleta de lixo";2;1;580;31,2
+"Privação de coleta de lixo";2;2;636;34,2
+"Privação de coleta de lixo";2;3;641;34,5
+"Privação de coleta de lixo";3;1;876;47,2
+"Privação de coleta de lixo";3;2;696;37,5
+"Privação de coleta de lixo";3;3;284;15,3
+"Privação de esgotamento";1;1;379;20,4
+"Privação de esgotamento";1;2;504;27,1
+"Privação de esgotamento";1;3;974;52,5
+"Privação de esgotamento";2;1;650;35
+"Privação de esgotamento";2;2;691;37,2
+"Privação de esgotamento";2;3;516;27,8
+"Privação de esgotamento";3;1;828;44,6
+"Privação de esgotamento";3;2;662;35,7
+"Privação de esgotamento";3;3;366;19,7
+"Privação de água";1;1;427;23
+"Privação de água";1;2;523;28,2
+"Privação de água";1;3;907;48,8
+"Privação de água";2;1;582;31,3
+"Privação de água";2;2;633;34,1
+"Privação de água";2;3;642;34,6
+"Privação de água";3;1;848;45,7
+"Privação de água";3;2;701;37,8
+"Privação de água";3;3;307;16,5
+"Renda";1;1;398;21,4
+"Renda";1;2;532;28,6
+"Renda";1;3;927;49,9
+"Renda";2;1;355;19,1
+"Renda";2;2;674;36,3
+"Renda";2;3;828;44,6
+"Renda";3;1;1104;59,5
+"Renda";3;2;651;35,1
+"Renda";3;3;101;5,4

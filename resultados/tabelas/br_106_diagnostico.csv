@@ -1,0 +1,31 @@
+"estratificador";"modelo";"hessiana_ok";"convergencia";"logLik";"gl";"n"
+"Renda";"bruto";TRUE;0;-297017,988563802;33;66840
+"Renda";"ajustado";TRUE;0;-291670,287448767;81;66840
+"Renda";"tendencia";TRUE;0;-291691,763417017;78;66840
+"Renda";"periodo";TRUE;0;-291655,604201496;89;66840
+"Renda";"deteccao";TRUE;0;-290743,703558438;83;66840
+"Renda";"tercil";TRUE;0;-291009,32044562;91;66840
+"Escolaridade";"bruto";TRUE;0;-296941,112726188;33;66840
+"Escolaridade";"ajustado";TRUE;0;-291613,62380218;81;66840
+"Escolaridade";"tendencia";TRUE;0;-291618,722952465;78;66840
+"Escolaridade";"periodo";TRUE;0;-291541,002748649;89;66840
+"Escolaridade";"deteccao";TRUE;0;-290705,257484666;83;66840
+"Escolaridade";"tercil";TRUE;0;-291016,041612242;91;66840
+"Privação de água";"bruto";TRUE;0;-296972,70193983;33;66840
+"Privação de água";"ajustado";TRUE;0;-291554,777568594;81;66840
+"Privação de água";"tendencia";TRUE;0;-291558,675799482;78;66840
+"Privação de água";"periodo";TRUE;0;-291515,525520836;89;66840
+"Privação de água";"deteccao";TRUE;0;-290654,409513317;83;66840
+"Privação de água";"tercil";TRUE;0;-290962,679088504;91;66840
+"Privação de esgotamento";"bruto";TRUE;0;-297167,917642996;33;66840
+"Privação de esgotamento";"ajustado";TRUE;0;-291748,067409824;81;66840
+"Privação de esgotamento";"tendencia";TRUE;0;-291764,251659199;78;66840
+"Privação de esgotamento";"periodo";TRUE;0;-291719,210758629;89;66840
+"Privação de esgotamento";"deteccao";TRUE;0;-290797,563366496;83;66840
+"Privação de esgotamento";"tercil";TRUE;0;-291117,812338283;91;66840
+"Privação de coleta de lixo";"bruto";TRUE;0;-297061,971174695;33;66840
+"Privação de coleta de lixo";"ajustado";TRUE;0;-291705,052760323;81;66840
+"Privação de coleta de lixo";"tendencia";TRUE;0;-291723,290281165;78;66840
+"Privação de coleta de lixo";"periodo";TRUE;0;-291612,756870973;89;66840
+"Privação de coleta de lixo";"deteccao";TRUE;0;-290768,804638717;83;66840
+"Privação de coleta de lixo";"tercil";TRUE;0;-291092,532873003;91;66840

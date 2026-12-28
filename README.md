@@ -1,88 +1,87 @@
-# Desigualdades socioambientais na incidência de dengue nos municípios brasileiros, 2022–2025
+# Desigualdades socioambientais e expansão da dengue no Brasil, 2014 a 2025
 
-Código e dados agregados do estudo ecológico sobre desigualdades socioambientais na incidência de dengue nos 5.570 municípios brasileiros entre 2022 e 2025.
+Código e dados agregados do estudo ecológico com os 5.570 municípios brasileiros.
 
-> **Artigo:** [referência e DOI após a publicação]
-> **DOI deste repositório (Zenodo):** [inserir após o arquivamento]
+> **Artigo:** em preparação. A referência será incluída após a publicação.
+> **DOI deste repositório:** será incluído após o arquivamento no Zenodo.
 
-## Resumo do estudo
+## O estudo
 
-Foram analisadas as notificações de dengue do Sistema de Informação de Agravos de Notificação (SINAN), as estimativas populacionais municipais e seis indicadores do Censo Demográfico de 2022 (renda, escolaridade, privações de água, esgotamento e coleta de lixo, e densidade demográfica). O estudo estimou medidas absolutas e relativas de desigualdade (índice angular, SII; índice relativo, RII; índice de concentração, CIX; diferença média absoluta, MAD), um escore de vulnerabilidade socioambiental acumulada, análises espaciais bivariadas (Moran e LISA) e modelos binomiais negativos mistos ajustados por região e ano.
+Analisamos a relação entre condição socioambiental (renda, escolaridade, água, esgotamento e coleta de lixo) e incidência de casos prováveis de dengue. Estimamos o índice angular (SII), o índice relativo (RII) e o índice de concentração (CIX), este separado em parcelas entre as regiões e dentro delas. Ajustamos modelos binomiais negativos mistos por região, ano e urbanização. As internações foram o desfecho secundário.
 
-## Estrutura
+## Dados
 
-```
-desigualdades_dengue/
-├── 01_ ... 81_*.R          Preparação, integração e conferência das bases (ver abaixo)
-├── 82_ ... 89_*.R          Análises e produtos do artigo
-├── dados_publicos/          Base municipal agregada (gerada pelo script 89)
-├── dados_brutos/            NÃO versionado: microdados e arquivos originais
-├── dados_tratados/          NÃO versionado: bases intermediárias (.rds)
-├── resultados/              Tabelas, mapas e gráficos gerados pelos scripts
-├── desigualdades_dengue.Rproj
-├── LICENSE
-└── CITATION.cff
-```
+A pasta `dados_publicos/` tem três arquivos:
 
-Os scripts usam caminhos relativos à raiz do projeto. Abra o `desigualdades_dengue.Rproj` no RStudio antes de rodá-los.
-
-## Scripts
-
-| Etapas | Conteúdo |
+| Arquivo | Conteúdo |
 |:--|:--|
-| 01 a 13 | Indicadores do Censo 2022 (IBGE) e populações municipais |
-| 14 a 22a | Importação e conferência das notificações de dengue (SINAN, 2022 a 2025) |
-| 23 a 28 | Integração casos e população, compatibilização de códigos e primeiras taxas |
-| 29 a 39 | Conferência da base unificada e tratamento dos dados do Espírito Santo |
-| 40 a 48 | Integração nacional das fontes e cenários de classificação dos casos |
-| 49 a 60 | Auditoria de classificação, escolaridade e densidade, estratificadores finais (56), municípios sem registros (59) e taxas por grupo (60) |
-| 61 a 81 | Análises exploratórias e diagnósticos de modelos (não usados diretamente no artigo) |
-| **82** | Medidas-resumo de desigualdade (SII, RII, CIX, MAD), bootstrap, mudança anual e sensibilidade |
-| **83** | Figura 1: mapas de incidência (Bayes empírico local) |
-| **84** | Mapas bivariados, Moran global e LISA bivariado |
-| **85** | Equiplots e evolução do SII e do CIX |
-| **86** | Modelos binomiais negativos mistos (associação ajustada) |
-| **87** | Tabelas finais do manuscrito |
-| **88** | Vulnerabilidade acumulada e tipologia dos municípios |
-| **89** | Exportação da base municipal agregada para este repositório |
+| `base_municipal_dengue_2014_2025.csv` | População, casos, internações, vínculos a planos de saúde e equipes de Saúde da Família por município e ano |
+| `indicadores_socioambientais_2010_2022.csv` | Indicadores dos Censos de 2010 e 2022 por município |
+| `dicionario_de_dados.csv` | Descrição das variáveis |
 
-## Como reproduzir
+Todos os dados são contagens ou proporções por município. Os microdados do SINAN não são redistribuídos aqui.
 
-**Opção 1: a partir dos dados agregados (recomendada).** Os arquivos em `dados_publicos/` contêm o painel município-ano (casos, população e indicadores) usado em todas as análises. Eles permitem refazer as taxas, as medidas de desigualdade e os modelos sem baixar os microdados.
+Boa Esperança do Norte (MT), instalado em 2025, foi somado a Sorriso. As regiões administrativas do Distrito Federal foram reunidas em um único código. O Espírito Santo tem registro incompleto na base nacional de 2020 a 2022.
 
-**Opção 2: do início.** Baixe os microdados do SINAN (DATASUS), as estimativas populacionais e as tabelas do Censo 2022, e rode os scripts em ordem numérica. Os scripts 82 a 88 leem as bases intermediárias geradas pelas etapas 56, 59 e 60.
+## Scripts do artigo
 
-Requisitos: R 4.6.1 e os pacotes `dplyr`, `tidyr`, `tibble`, `MASS`, `glmmTMB`, `sf`, `geobr`, `spdep`, `ggplot2`, `patchwork`, `ggspatial`, `scales` e `gt`.
+Rode na ordem numérica, com o projeto `desigualdades_dengue.Rproj` aberto no RStudio.
+
+| Script | Conteúdo |
+|:--|:--|
+| 93 | Indicadores de confirmação dos casos |
+| 95 | Internações por dengue (SIH/SUS) |
+| 96 | População municipal, 2014 a 2025 |
+| 97 | Notificações do SINAN, 2014 a 2021 |
+| 98 e 98a | Indicadores do Censo de 2010 |
+| 99 a 101 | Painel de 2014 a 2025, medidas de desigualdade e primeira decomposição |
+| 102 a 104 | Porte do município, vínculos a planos de saúde e população sem plano |
+| 105 | Contagem dos casos com critério único em toda a série |
+| **106** | **Análise principal: SII, RII, CIX, decomposição, tendência, modelos, escore e tipologia** |
+| **107** | **Figura 1** |
+| **108** | **Figura 2: mapas de incidência** |
+| **109** | **Figura 3 e Figura S1: mapas bivariados, Moran e LISA** |
+| **110** | **Internações, com e sem população de planos de saúde** |
+| **111** | **Modelos com urbanização e cobertura da Saúde da Família** |
+| **112** | **Sensibilidade: tendência, tipologia e dependência espacial** |
+| 113 | Exportação dos dados agregados para este repositório |
+
+Os scripts 01 a 92 e 94 vêm de etapas anteriores, com dados de 2022 a 2025. Alguns preparam bases usadas depois, como os indicadores do Censo de 2022 (até o 56). Os resultados finais do artigo vêm dos scripts 106 a 112.
+
+## Resultados
+
+As tabelas do artigo saem dos arquivos `br_106` a `br_112` em `resultados/tabelas/`. As figuras finais estão em `resultados/figuras/` e `resultados/mapas/` (arquivos `br_108` e `br_109`). Os demais arquivos são de versões anteriores.
+
+## Programas
+
+As análises finais foram feitas no R 4.3.3, com `glmmTMB` 1.1.8, `spdep` 1.3.1 e `spatialreg` 1.3.1.
 
 ```r
-install.packages(c("dplyr", "tidyr", "tibble", "MASS", "glmmTMB", "sf", "geobr",
-                   "spdep", "ggplot2", "patchwork", "ggspatial", "scales", "gt"))
+install.packages(c("dplyr", "tidyr", "tibble", "glmmTMB", "sf", "geobr", "spdep",
+                   "spatialreg", "ggplot2", "patchwork", "ragg", "scales", "jsonlite",
+                   "data.table", "curl", "ggspatial"))
 ```
 
-## Fontes de dados
+## Fontes
 
-| Dado | Fonte | Acesso |
-|:--|:--|:--|
-| Notificações de dengue, 2022 a 2025 | SINAN, Departamento de Informação e Informática do SUS (DATASUS) | Público |
-| Notificações do Espírito Santo | [fonte estadual a informar] | [a informar] |
-| População municipal, 2022 a 2025 | RIPSA e CGIAE/SVSA, Ministério da Saúde | Público |
-| Indicadores socioambientais | Censo Demográfico 2022, IBGE | Público |
-| Malhas municipais e estaduais | IBGE, via pacote `geobr` | Público |
-
-Os microdados do SINAN não são redistribuídos aqui. Os dados de `dados_publicos/` são agregados por município e não permitem identificar indivíduos.
+| Dado | Fonte |
+|:--|:--|
+| Notificações de dengue | SINAN, Ministério da Saúde |
+| Internações | SIH/SUS, Ministério da Saúde |
+| População | RIPSA, publicada pelo DATASUS |
+| Indicadores e população urbana | Censos de 2010 e 2022, IBGE |
+| Vínculos a planos de saúde | ANS |
+| Equipes de Saúde da Família | CNES |
+| Malhas municipais e estaduais | IBGE, pelo pacote `geobr` |
 
 ## Uso de inteligência artificial
 
-O assistente Claude (Anthropic) apoiou a elaboração e a revisão dos scripts em R, a formatação de tabelas e figuras e a revisão da redação. Todas as análises foram executadas e conferidas pelos autores.
+O assistente Claude (Anthropic) apoiou a escrita e a correção dos scripts, a execução preliminar das análises, a formatação das figuras e a redação. Os autores são responsáveis pelo conteúdo.
 
-## Como citar
+## Licença e citação
 
-Use os dados do arquivo `CITATION.cff` ou o botão "Cite this repository" do GitHub.
-
-## Licença
-
-Código: licença MIT. Dados em `dados_publicos/` e figuras: CC BY 4.0. Ver `LICENSE`.
+Código: licença MIT. Dados agregados e figuras: CC BY 4.0. Para citar, use o botão "Cite this repository" do GitHub.
 
 ## Contato
 
-David Francisco Vieira Leite, Programa de Pós-Graduação em Medicina Tropical, Universidade de Brasília. [e-mail]
+David Francisco Vieira Leite, Programa de Pós-Graduação em Medicina Tropical, Universidade de Brasília. david.vieiralog@gmail.com

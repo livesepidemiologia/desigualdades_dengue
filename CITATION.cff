@@ -1,24 +1,29 @@
 cff-version: 1.2.0
 message: "Se usar este código ou estes dados, cite o repositório e o artigo."
-title: "Desigualdades socioambientais na incidência de dengue nos municípios brasileiros, 2022-2025: código e dados agregados"
+title: "Desigualdades socioambientais e expansão da dengue no Brasil, 2014 a 2025: código e dados agregados"
 type: software
 authors:
   - family-names: "Leite"
     given-names: "David Francisco Vieira"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-    affiliation: "Universidade de Brasília"
-  - family-names: "Araújo"
-    given-names: "Wildo Navegantes de"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0000-0001-9110-3301"
     affiliation: "Universidade de Brasília"
   - family-names: "Souza"
     given-names: "Ramon Mendes de"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0003-2614-247X"
+    affiliation: "Universidade de Brasília"
   - family-names: "Silva"
     given-names: "Jean Carlos Custodio da"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Universidade de Brasília"
+  - family-names: "Oliveira"
+    given-names: "Lucas Felipe Carvalho"
+    orcid: "https://orcid.org/0000-0002-8138-6704"
+    affiliation: "Senado Federal"
+  - family-names: "Araújo"
+    given-names: "Wildo Navegantes de"
+    orcid: "https://orcid.org/0000-0002-6856-4094"
+    affiliation: "Universidade de Brasília"
+repository-code: "https://github.com/livesepidemiologia/desigualdades_dengue"
 version: "1.0.0"
-date-released: "2026-11-13"
 license: MIT
 keywords:
   - dengue
