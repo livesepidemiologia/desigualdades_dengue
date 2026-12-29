@@ -3,7 +3,6 @@
 Código e dados agregados do estudo ecológico com os 5.570 municípios brasileiros.
 
 > **Artigo:** em preparação. A referência será incluída após a publicação.
-> **DOI deste repositório:** será incluído após o arquivamento no Zenodo.
 
 ## O estudo
 
