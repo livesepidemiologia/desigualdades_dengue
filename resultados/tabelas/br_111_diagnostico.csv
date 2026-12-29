@@ -1,26 +1,26 @@
 "estratificador";"modelo";"hessiana_ok";"convergencia";"logLik";"gl";"n"
-"Renda";"urb";TRUE;0;-291486,363419563;83;66840
+"Renda";"urb";TRUE;0;-291486,363414112;83;66840
 "Renda";"urb_aps";TRUE;0;-291456,590820939;85;66840
-"Renda";"urb_periodo";TRUE;0;-291468,210926064;91;66840
+"Renda";"urb_periodo";TRUE;0;-291468,210920936;91;66840
 "Renda";"int_total";TRUE;0;-138533,914637598;83;66840
-"Renda";"int_semplano";TRUE;0;-138521,182497895;83;66840
-"Escolaridade";"urb";TRUE;0;-291477,617868694;83;66840
-"Escolaridade";"urb_aps";TRUE;0;-291448,590099841;85;66840
-"Escolaridade";"urb_periodo";TRUE;0;-291421,242060554;91;66840
+"Renda";"int_semplano";TRUE;0;-138521,182497896;83;66840
+"Escolaridade";"urb";TRUE;0;-291477,61786379;83;66840
+"Escolaridade";"urb_aps";TRUE;0;-291448,590099843;85;66840
+"Escolaridade";"urb_periodo";TRUE;0;-291421,242060555;91;66840
 "Escolaridade";"int_total";TRUE;0;-138535,839477437;83;66840
 "Escolaridade";"int_semplano";TRUE;0;-138522,830140507;83;66840
-"Privação de água";"urb";TRUE;0;-291428,350567699;83;66840
-"Privação de água";"urb_aps";TRUE;0;-291399,309165144;85;66840
-"Privação de água";"urb_periodo";TRUE;0;-291397,44719555;91;66840
-"Privação de água";"int_total";TRUE;0;-138499,706651474;83;66840
-"Privação de água";"int_semplano";TRUE;0;-138484,672609025;83;66840
-"Privação de esgotamento";"urb";TRUE;0;-291467,116224438;83;66840
-"Privação de esgotamento";"urb_aps";TRUE;0;-291443,905934207;85;66840
-"Privação de esgotamento";"urb_periodo";TRUE;0;-291429,774784522;91;66840
+"Privação de água";"urb";TRUE;0;-291428,3505677;83;66840
+"Privação de água";"urb_aps";TRUE;0;-291399,309165143;85;66840
+"Privação de água";"urb_periodo";TRUE;0;-291397,447195552;91;66840
+"Privação de água";"int_total";TRUE;0;-138499,706651473;83;66840
+"Privação de água";"int_semplano";TRUE;0;-138484,672609026;83;66840
+"Privação de esgotamento";"urb";TRUE;0;-291467,116224439;83;66840
+"Privação de esgotamento";"urb_aps";TRUE;0;-291443,905934209;85;66840
+"Privação de esgotamento";"urb_periodo";TRUE;0;-291429,774784524;91;66840
 "Privação de esgotamento";"int_total";TRUE;0;-138530,75184942;83;66840
 "Privação de esgotamento";"int_semplano";TRUE;0;-138521,446613922;83;66840
-"Privação de coleta de lixo";"urb";TRUE;0;-291503,716869151;83;66840
-"Privação de coleta de lixo";"urb_aps";TRUE;0;-291481,198713884;85;66840
+"Privação de coleta de lixo";"urb";TRUE;0;-291503,716869153;83;66840
+"Privação de coleta de lixo";"urb_aps";TRUE;0;-291481,198713888;85;66840
 "Privação de coleta de lixo";"urb_periodo";TRUE;0;-291436,779338346;91;66840
-"Privação de coleta de lixo";"int_total";TRUE;0;-138490,123236709;83;66840
+"Privação de coleta de lixo";"int_total";TRUE;0;-138490,123236708;83;66840
 "Privação de coleta de lixo";"int_semplano";TRUE;0;-138492,903262552;83;66840

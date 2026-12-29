@@ -37,23 +37,25 @@ Rode na ordem numérica, com o projeto `desigualdades_dengue.Rproj` aberto no RS
 | 102 a 104 | Porte do município, vínculos a planos de saúde e população sem plano |
 | 105 | Contagem dos casos com critério único em toda a série |
 | **106** | **Análise principal: SII, RII, CIX, decomposição, tendência, modelos, escore e tipologia** |
-| **107** | **Figura 1** |
-| **108** | **Figura 2: mapas de incidência** |
-| **109** | **Figura 3 e Figura S1: mapas bivariados, Moran e LISA** |
+| **107** | **Figura 2: desigualdades por ano** |
+| **108** | **Figura S1: mapas de incidência, 2022 a 2025** |
+| **109** | **Figura 3 e Figura S2: mapas bivariados, Moran e LISA** |
 | **110** | **Internações, com e sem população de planos de saúde** |
 | **111** | **Modelos com urbanização e cobertura da Saúde da Família** |
 | **112** | **Sensibilidade: tendência, tipologia e dependência espacial** |
 | 113 | Exportação dos dados agregados para este repositório |
+| **116** | **Figura 1: mapas de incidência por período, 2014 a 2025** |
+| 114 e 115 | Reprodução e conferência das etapas 106 a 112 e 116 (`RODAR_ETAPA_114.bat` e `RODAR_FIGURAS.bat`) |
 
-Os scripts 01 a 92 e 94 vêm de etapas anteriores, com dados de 2022 a 2025. Alguns preparam bases usadas depois, como os indicadores do Censo de 2022 (até o 56). Os resultados finais do artigo vêm dos scripts 106 a 112.
+Os scripts 01 a 92 e 94 vêm de etapas anteriores, com dados de 2022 a 2025. Alguns preparam bases usadas depois, como os indicadores do Censo de 2022 (até o 56). Os resultados finais do artigo vêm dos scripts 106 a 112 e 116.
 
 ## Resultados
 
-As tabelas do artigo saem dos arquivos `br_106` a `br_112` em `resultados/tabelas/`. As figuras finais estão em `resultados/figuras/` e `resultados/mapas/` (arquivos `br_108` e `br_109`). Os demais arquivos são de versões anteriores.
+As tabelas do artigo saem dos arquivos `br_106` a `br_112` em `resultados/tabelas/`. As figuras finais estão em `resultados/figuras/` e `resultados/mapas/` (arquivos `br_108`, `br_109` e `br_116`). Os demais arquivos são de versões anteriores.
 
 ## Programas
 
-As análises finais foram feitas no R 4.3.3, com `glmmTMB` 1.1.8, `spdep` 1.3.1 e `spatialreg` 1.3.1.
+As análises foram feitas no R 4.6.1, com `glmmTMB` 1.1.15.2, `spdep` 1.4.2 e `spatialreg` 1.4.3. Todas as versões estão em `resultados/conferencia_114/br_114_versoes.txt`.
 
 ```r
 install.packages(c("dplyr", "tidyr", "tibble", "glmmTMB", "sf", "geobr", "spdep",

@@ -129,11 +129,12 @@ executar_etapa110 <- function(n_boot = 500, semente = 2026, refazer = FALSE) {
         mutate(municipio = factor(codigo_ibge), ano_fator = factor(ano),
                regiao = factor(regiao, levels = regioes))
       d$log_pop <- log(d[[bases[[b0]]]])
+      # profile = TRUE só acelera: o resultado é o mesmo do ajuste comum.
       m <- glmmTMB::glmmTMB(
         internacoes ~ grupo + regiao * ano_fator + offset(log_pop) + (1 | municipio),
         data = d, family = glmmTMB::nbinom2(link = "log"),
         dispformula = ~ ano_fator + regiao, sparseX = c(cond = TRUE, disp = TRUE),
-        control = glmmTMB::glmmTMBControl(optCtrl = list(iter.max = 3000, eval.max = 3000)))
+        control = glmmTMB::glmmTMBControl(profile = TRUE, optCtrl = list(iter.max = 3000, eval.max = 3000)))
       co <- summary(m)$coefficients$cond
       k <- grep("^grupo", rownames(co))
       r <- tibble::tibble(base = b0, estratificador = e, termo = rownames(co)[k],

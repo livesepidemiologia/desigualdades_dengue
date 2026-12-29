@@ -350,12 +350,13 @@ executar_etapa106 <- function(n_boot = 500, semente = 2026, refazer = FALSE) {
         stopifnot(nrow(d) == 66840, !anyNA(d$z))
         f <- as.formula(paste("casos ~", modelos[[tipo]],
                               "+ offset(log_populacao) + (1 | municipio)"))
+        # profile = TRUE só acelera: o resultado é o mesmo do ajuste comum.
         m <- glmmTMB::glmmTMB(f, data = d,
                               family = glmmTMB::nbinom2(link = "log"),
                               dispformula = ~ ano_fator + regiao,
                               sparseX = c(cond = TRUE, disp = TRUE),
                               control = glmmTMB::glmmTMBControl(
-                                optCtrl = list(iter.max = 3000, eval.max = 3000)))
+                                profile = TRUE, optCtrl = list(iter.max = 3000, eval.max = 3000)))
         co <- summary(m)$coefficients$cond
         k <- grep("^grupo|^G[2-5]_|^z|^T[23]$", rownames(co))
         r <- list(

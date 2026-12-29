@@ -301,17 +301,13 @@ executar_etapa108a <- function() {
 
   mapas <- Map(fazer_mapa, periodos, titulos)
 
-  # Escala e norte no painel E, se ggspatial estiver instalado
-  if (requireNamespace("ggspatial", quietly = TRUE)) {
-    mapas[[5]] <- mapas[[5]] +
-      ggspatial::annotation_scale(location = "bl", width_hint = 0.25,
-                                  text_cex = 0.7, text_family = fonte, height = grid::unit(0.15, "cm")) +
-      ggspatial::annotation_north_arrow(
-        location = "tr", height = grid::unit(0.7, "cm"),
-        width = grid::unit(0.5, "cm"),
-        style = ggspatial::north_arrow_minimal()
-      )
-  }
+  # Escala de 500 km no painel E (projeção em metros)
+  x0 <- moldura[["xmin"]] + 1.5e5; y0 <- moldura[["ymin"]] + 2.5e5
+  mapas[[5]] <- mapas[[5]] +
+    annotate("rect", xmin = x0 + c(0, 2.5e5), xmax = x0 + c(2.5e5, 5e5), ymin = y0, ymax = y0 + 6e4,
+             fill = c("black", "white"), color = "black", linewidth = 0.2) +
+    annotate("text", x = x0 + 2.5e5, y = y0 + 1.1e5, label = "500 km", vjust = 0,
+             size = 8 / .pt, family = fonte)
 
   figura <- (mapas[[1]] | mapas[[2]] | mapas[[3]]) /
     (mapas[[4]] | mapas[[5]] | guide_area()) +
